@@ -5,6 +5,8 @@ Made primarily to apply **PNG: PhotoRealistic** graphics to multiplayer clients.
 
 > **Status: experimental.** Texture swapping has been confirmed in game. Sound redirection pairs events correctly in logs, but has had little listening testing. Expect bugs.
 
+<img width="2560" height="1440" alt="image" src="https://i.imgur.com/BVXlJMz.jpeg"/>
+
 ## Features
 
 - Reads ZIP and HashFS (`SCS#`) mods listed in a plain text file
